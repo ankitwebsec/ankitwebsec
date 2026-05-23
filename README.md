@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ankit 👋
 
-<!--
-**ankitwebsec/ankitwebsec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student focused on learning:
+- Web Application Security
+- VAPT
+- API Security
+- OWASP Top 10
+- Burp Suite
 
-Here are some ideas to get you started:
+## Current Focus
+- PortSwigger Web Security Academy
+- Practical Labs
+- Public Learning Documentation
+- Building Real Skills Consistently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Learning Journey
+Currently documenting my cybersecurity progress through notes, labs, and writeups.
